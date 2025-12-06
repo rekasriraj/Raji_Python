@@ -1,0 +1,42 @@
+Print your name and your goal in one line
+def printname(a1: str, a2: str):
+  print ("My Name is"+a1+"and my goal is to"+a2)
+
+Create a list of 5 numbers and print the sum
+def sumof(nums):
+  total=0
+  for i in nums:
+    total=total+i
+  return(total)
+
+Given a string "hello world", count how many l are there
+def checkl(str1: str):
+  count=0
+  for i in str1:
+    if i=='l':
+      count=count+1
+  return(count)
+
+Write a program to find the largest number from a list
+def checkmax (nums):
+  temp=nums[0]
+  i=0
+  
+  while i< len(nums):
+  
+    if nums[i]>temp:
+      temp=nums[i]
+    i=i+1
+  return(temp)
+
+Write a program that checks whether a number is prime or not
+def checkprime(number):
+  if number<=1:
+    return("its not a prime number")
+  
+  i=2
+  while i<number:
+    if number%i==0:
+      return("its not a prime number")
+    i+=1
+  return("its a prime number")
